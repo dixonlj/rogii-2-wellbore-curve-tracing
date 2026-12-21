@@ -1,4 +1,4 @@
-![ROGII 2 Final Result](github_banner.png)
+![ROGII 2 Final Result](github_banner.svg)
 
 # ROGII 2: Wellbore Curve Tracing — Solo Solution Write-up
 
